@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Blood Test",
+    "description": "Fast lab testing with same-day result support.",
+    "icon": "🩸"
+  },
+  {
+    "name": "X-Ray",
+    "description": "High-resolution imaging for bones and chest diagnostics.",
+    "icon": "🖼️"
+  },
+  {
+    "name": "MRI",
+    "description": "Detailed scans to evaluate soft tissues and joints.",
+    "icon": "🧲"
+  },
+  {
+    "name": "CT Scan",
+    "description": "Clear, fast imaging for complex medical needs.",
+    "icon": "📡"
+  },
+  {
+    "name": "Ultrasound",
+    "description": "Comfortable imaging for pregnancy and internal assessments.",
+    "icon": "🔊"
+  },
+  {
+    "name": "Vaccination",
+    "description": "Preventive immunization schedules for all ages.",
+    "icon": "💉"
+  },
+  {
+    "name": "Surgery",
+    "description": "Modern surgical care with attentive post-op support.",
+    "icon": "🛏️"
+  },
+  {
+    "name": "Dental Care",
+    "description": "Comprehensive dentistry from prevention to cosmetic treatments.",
+    "icon": "🦷"
+  },
+  {
+    "name": "Emergency Care",
+    "description": "Immediate attention for urgent or unexpected medical concerns.",
+    "icon": "🚨"
+  },
+  {
+    "name": "Health Checkup",
+    "description": "Complete screenings and wellness guidance for every season.",
+    "icon": "🩺"
+  }
+]

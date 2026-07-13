@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Alicia M.",
+    "role": "Patient",
+    "rating": 5,
+    "comment": "The care team feels genuinely supportive from the first call to the last follow-up.",
+    "avatar": "AM"
+  },
+  {
+    "name": "James R.",
+    "role": "Patient",
+    "rating": 5,
+    "comment": "Everything felt organized, modern, and reassuring. I booked in minutes.",
+    "avatar": "JR"
+  },
+  {
+    "name": "Nina P.",
+    "role": "Patient",
+    "rating": 5,
+    "comment": "I appreciated the quick response and the thoughtful guidance from the staff.",
+    "avatar": "NP"
+  }
+]

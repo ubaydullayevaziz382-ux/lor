@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Cardiology",
+    "description": "Advanced heart screening, monitoring, and rehabilitation programs.",
+    "doctors": 6,
+    "icon": "💓"
+  },
+  {
+    "name": "Dentistry",
+    "description": "Restorative, cosmetic, and family dental care in a modern clinic.",
+    "doctors": 4,
+    "icon": "🦷"
+  },
+  {
+    "name": "Neurology",
+    "description": "Diagnostic support and therapy for brain, nerve, and movement conditions.",
+    "doctors": 3,
+    "icon": "🧠"
+  },
+  {
+    "name": "Pediatrics",
+    "description": "Comprehensive care for infants, children, and adolescents.",
+    "doctors": 5,
+    "icon": "🧒"
+  },
+  {
+    "name": "Surgery",
+    "description": "Safe surgical planning with minimally invasive treatment options.",
+    "doctors": 4,
+    "icon": "🩺"
+  },
+  {
+    "name": "Orthopedics",
+    "description": "Fast recovery plans for joints, bones, and sports injuries.",
+    "doctors": 3,
+    "icon": "🦴"
+  },
+  {
+    "name": "Dermatology",
+    "description": "Medical and cosmetic treatments designed for healthy skin.",
+    "doctors": 2,
+    "icon": "🫧"
+  },
+  {
+    "name": "Radiology",
+    "description": "Modern imaging and rapid screenings for confident diagnosis.",
+    "doctors": 4,
+    "icon": "📷"
+  },
+  {
+    "name": "Laboratory",
+    "description": "Accurate diagnostics and rapid pathology results.",
+    "doctors": 2,
+    "icon": "🧪"
+  },
+  {
+    "name": "Emergency",
+    "description": "Round-the-clock urgent care for immediate medical support.",
+    "doctors": 3,
+    "icon": "🚑"
+  }
+]

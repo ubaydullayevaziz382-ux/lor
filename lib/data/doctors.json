@@ -1,0 +1,377 @@
+[
+  {
+    "id": 1,
+    "slug": "dr-sophia-chen",
+    "name": "Dr. Sophia Chen",
+    "specialty": "Cardiologist",
+    "department": "Cardiology",
+    "experience": "15 years",
+    "rating": 4.9,
+    "workingDays": ["Mon", "Wed", "Fri"],
+    "workingHours": "09:00 - 18:00",
+    "languages": ["English", "Mandarin"],
+    "price": "$180",
+    "description": "Specializes in preventive cardiology and advanced heart rhythm care.",
+    "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=900&q=80",
+    "biography": "Dr. Chen combines precise diagnostics with compassionate long-term heart care for patients of all ages.",
+    "education": [
+      "MD, Johns Hopkins University",
+      "Fellowship in Interventional Cardiology"
+    ],
+    "certificates": [
+      "American Board of Cardiology",
+      "Certified Heart Failure Specialist"
+    ],
+    "services": ["ECG", "Stress Test", "Heart Rhythm Monitoring"],
+    "schedule": ["Mon 09:00", "Wed 11:00", "Fri 13:00"],
+    "reviews": [
+      {
+        "name": "Mina",
+        "comment": "Excellent bedside manner and clear guidance.",
+        "rating": 5
+      },
+      {
+        "name": "Daniel",
+        "comment": "Very precise and reassuring during treatment.",
+        "rating": 5
+      }
+    ],
+    "availableTimes": ["09:00", "10:00", "11:30", "14:00", "15:30"]
+  },
+  {
+    "id": 2,
+    "slug": "dr-michael-ross",
+    "name": "Dr. Michael Ross",
+    "specialty": "Dentist",
+    "department": "Dentistry",
+    "experience": "12 years",
+    "rating": 4.8,
+    "workingDays": ["Tue", "Thu", "Sat"],
+    "workingHours": "08:30 - 17:30",
+    "languages": ["English", "Spanish"],
+    "price": "$120",
+    "description": "Focused on cosmetic dentistry and minimally invasive restorative solutions.",
+    "image": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=900&q=80",
+    "biography": "Dr. Ross believes in preventative care and elegant, long-lasting dental treatments.",
+    "education": ["DDS, Columbia University", "Advanced Aesthetic Dentistry"],
+    "certificates": [
+      "American Dental Association",
+      "Cosmetic Dentistry Fellowship"
+    ],
+    "services": ["Teeth Whitening", "Veneers", "Root Canal"],
+    "schedule": ["Tue 08:30", "Thu 12:30", "Sat 10:00"],
+    "reviews": [
+      {
+        "name": "Lara",
+        "comment": "Professional and gentle with great results.",
+        "rating": 5
+      }
+    ],
+    "availableTimes": ["08:30", "10:00", "12:00", "14:30", "16:00"]
+  },
+  {
+    "id": 3,
+    "slug": "dr-ana-patel",
+    "name": "Dr. Ana Patel",
+    "specialty": "Neurologist",
+    "department": "Neurology",
+    "experience": "14 years",
+    "rating": 4.9,
+    "workingDays": ["Mon", "Thu", "Fri"],
+    "workingHours": "10:00 - 19:00",
+    "languages": ["English", "Hindi"],
+    "price": "$200",
+    "description": "Expert in migraine management and neurorehabilitation programs.",
+    "image": "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=900&q=80",
+    "biography": "Dr. Patel helps patients regain confidence and mobility through tailored neurological treatment plans.",
+    "education": [
+      "MBBS, University of Mumbai",
+      "Neurology Residency, Mayo Clinic"
+    ],
+    "certificates": ["Neurology Board Certification", "EEG Interpretation"],
+    "services": ["Migraine Care", "Neuro Exam", "Sleep Study Review"],
+    "schedule": ["Mon 10:00", "Thu 14:00", "Fri 16:30"],
+    "reviews": [
+      {
+        "name": "Noah",
+        "comment": "Very detailed and kind during my consultation.",
+        "rating": 5
+      }
+    ],
+    "availableTimes": ["10:00", "11:00", "13:30", "15:00", "16:30"]
+  },
+  {
+    "id": 4,
+    "slug": "dr-lina-martin",
+    "name": "Dr. Lina Martin",
+    "specialty": "Pediatrician",
+    "department": "Pediatrics",
+    "experience": "11 years",
+    "rating": 4.7,
+    "workingDays": ["Mon", "Tue", "Wed", "Sat"],
+    "workingHours": "08:00 - 16:00",
+    "languages": ["English", "French"],
+    "price": "$140",
+    "description": "Offers family-centered pediatric checkups and developmental support.",
+    "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=900&q=80",
+    "biography": "Dr. Martin is known for gentle, evidence-based care for children and teenagers.",
+    "education": ["MD, University of Toronto", "Pediatrics Residency"],
+    "certificates": [
+      "American Academy of Pediatrics",
+      "Neonatal Care Certification"
+    ],
+    "services": ["Vaccination", "Growth Monitoring", "Well Child Visits"],
+    "schedule": ["Mon 08:00", "Tue 10:30", "Sat 09:30"],
+    "reviews": [
+      {
+        "name": "Ava",
+        "comment": "Calm and reassuring for my daughter.",
+        "rating": 5
+      }
+    ],
+    "availableTimes": ["08:00", "09:30", "10:30", "12:00", "14:00"]
+  },
+  {
+    "id": 5,
+    "slug": "dr-hassan-khalil",
+    "name": "Dr. Hassan Khalil",
+    "specialty": "Dermatologist",
+    "department": "Dermatology",
+    "experience": "13 years",
+    "rating": 4.8,
+    "workingDays": ["Wed", "Thu", "Fri"],
+    "workingHours": "09:30 - 18:30",
+    "languages": ["English", "Arabic"],
+    "price": "$160",
+    "description": "Specializes in dermatology surgery and skin health assessments.",
+    "image": "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=900&q=80",
+    "biography": "Dr. Khalil combines medical dermatology and cosmetic expertise to deliver tailored skin care.",
+    "education": ["MD, Cairo University", "Dermatology Fellowship"],
+    "certificates": [
+      "Board-Certified Dermatologist",
+      "Laser Therapy Certification"
+    ],
+    "services": ["Acne Therapy", "Mole Assessment", "Laser Treatment"],
+    "schedule": ["Wed 09:30", "Thu 13:00", "Fri 15:00"],
+    "reviews": [
+      {
+        "name": "Riley",
+        "comment": "Great treatment plan and very clear explanations.",
+        "rating": 5
+      }
+    ],
+    "availableTimes": ["09:30", "11:00", "13:00", "15:00", "17:00"]
+  },
+  {
+    "id": 6,
+    "slug": "dr-emma-garcia",
+    "name": "Dr. Emma Garcia",
+    "specialty": "Orthopedic",
+    "department": "Orthopedics",
+    "experience": "16 years",
+    "rating": 4.9,
+    "workingDays": ["Tue", "Fri", "Sat"],
+    "workingHours": "09:00 - 17:00",
+    "languages": ["English", "Portuguese"],
+    "price": "$170",
+    "description": "Leads joint replacement and minimally invasive orthopedic care.",
+    "image": "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=900&q=80",
+    "biography": "Dr. Garcia has a reputation for restoring mobility with modern, patient-focused orthopedic methods.",
+    "education": [
+      "MD, University of Buenos Aires",
+      "Orthopedic Surgery Residency"
+    ],
+    "certificates": [
+      "American Academy of Orthopaedic Surgeons",
+      "Joint Replacement Specialist"
+    ],
+    "services": ["Joint Assessment", "Sports Injury Care", "Rehab Plan"],
+    "schedule": ["Tue 09:00", "Fri 11:30", "Sat 14:00"],
+    "reviews": [
+      {
+        "name": "Jules",
+        "comment": "Excellent recovery plan and supportive care.",
+        "rating": 5
+      }
+    ],
+    "availableTimes": ["09:00", "10:30", "12:00", "14:00", "16:00"]
+  },
+  {
+    "id": 7,
+    "slug": "dr-julian-owens",
+    "name": "Dr. Julian Owens",
+    "specialty": "Surgeon",
+    "department": "Surgery",
+    "experience": "18 years",
+    "rating": 4.9,
+    "workingDays": ["Mon", "Wed", "Thu"],
+    "workingHours": "08:00 - 18:00",
+    "languages": ["English", "German"],
+    "price": "$220",
+    "description": "Handles surgical planning, minimally invasive procedures, and follow-up care.",
+    "image": "https://images.unsplash.com/photo-1612277795421-9bc7706a4a34?auto=format&fit=crop&w=900&q=80",
+    "biography": "Dr. Owens is known for thoughtful surgical planning and attentive postoperative support.",
+    "education": ["MD, Yale University", "General Surgery Residency"],
+    "certificates": ["American College of Surgeons", "Laparoscopic Surgery"],
+    "services": [
+      "General Surgery",
+      "Minimally Invasive Procedures",
+      "Pre-op Assessment"
+    ],
+    "schedule": ["Mon 08:00", "Wed 13:30", "Thu 15:00"],
+    "reviews": [
+      {
+        "name": "Sarah",
+        "comment": "Safe, professional and compassionate.",
+        "rating": 5
+      }
+    ],
+    "availableTimes": ["08:00", "09:30", "13:30", "15:00", "16:30"]
+  },
+  {
+    "id": 8,
+    "slug": "dr-kavya-menon",
+    "name": "Dr. Kavya Menon",
+    "specialty": "ENT",
+    "department": "ENT",
+    "experience": "10 years",
+    "rating": 4.7,
+    "workingDays": ["Mon", "Tue", "Sat"],
+    "workingHours": "10:00 - 17:00",
+    "languages": ["English", "Tamil"],
+    "price": "$150",
+    "description": "Treats ear, nose, and throat concerns with modern diagnostics.",
+    "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=900&q=80",
+    "biography": "Dr. Menon offers precise ENT evaluations and practical treatment plans tailored to daily life.",
+    "education": ["MBBS, AIIMS", "ENT Residency"],
+    "certificates": ["ENT Society Member", "Audiology Specialist"],
+    "services": ["Sinus Care", "Hearing Assessment", "Throat Examination"],
+    "schedule": ["Mon 10:00", "Tue 14:00", "Sat 11:30"],
+    "reviews": [
+      {
+        "name": "Priya",
+        "comment": "Very helpful and efficient appointments.",
+        "rating": 4
+      }
+    ],
+    "availableTimes": ["10:00", "11:30", "14:00", "15:30", "16:30"]
+  },
+  {
+    "id": 9,
+    "slug": "dr-nadia-ibrahim",
+    "name": "Dr. Nadia Ibrahim",
+    "specialty": "Ophthalmologist",
+    "department": "Radiology",
+    "experience": "9 years",
+    "rating": 4.8,
+    "workingDays": ["Wed", "Thu", "Fri"],
+    "workingHours": "09:00 - 16:30",
+    "languages": ["English", "Arabic"],
+    "price": "$155",
+    "description": "Focused on vision health, cataract care, and detailed eye screening.",
+    "image": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=900&q=80",
+    "biography": "Dr. Ibrahim is deeply committed to preserving sight through advanced diagnostics and conservative treatment.",
+    "education": ["MD, University of Cairo", "Ophthalmology Residency"],
+    "certificates": ["Eye Health Specialist", "Retina Fellowship"],
+    "services": ["Eye Exam", "Retina Review", "Cataract Consultation"],
+    "schedule": ["Wed 09:00", "Thu 12:00", "Fri 14:30"],
+    "reviews": [
+      {
+        "name": "Alicia",
+        "comment": "Great attention to detail and patience.",
+        "rating": 5
+      }
+    ],
+    "availableTimes": ["09:00", "10:30", "12:00", "14:30", "15:30"]
+  },
+  {
+    "id": 10,
+    "slug": "dr-fiona-kim",
+    "name": "Dr. Fiona Kim",
+    "specialty": "Gynecologist",
+    "department": "Radiology",
+    "experience": "13 years",
+    "rating": 4.8,
+    "workingDays": ["Tue", "Wed", "Thu"],
+    "workingHours": "09:00 - 17:30",
+    "languages": ["English", "Korean"],
+    "price": "$165",
+    "description": "Provides full-spectrum women’s health and preventative gynecological care.",
+    "image": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=900&q=80",
+    "biography": "Dr. Kim creates calm, informed care plans that support each stage of women’s health.",
+    "education": ["MD, Seoul National University", "Gynecology Residency"],
+    "certificates": ["OBGYN Board Certification", "Women’s Health Specialist"],
+    "services": ["Well Woman Visit", "Screening", "Hormone Care"],
+    "schedule": ["Tue 09:00", "Wed 13:00", "Thu 15:30"],
+    "reviews": [
+      {
+        "name": "Molly",
+        "comment": "Warm, professional and easy to talk to.",
+        "rating": 5
+      }
+    ],
+    "availableTimes": ["09:00", "10:30", "13:00", "15:30", "16:30"]
+  },
+  {
+    "id": 11,
+    "slug": "dr-owen-bell",
+    "name": "Dr. Owen Bell",
+    "specialty": "Urologist",
+    "department": "Laboratory",
+    "experience": "12 years",
+    "rating": 4.7,
+    "workingDays": ["Mon", "Fri", "Sat"],
+    "workingHours": "10:00 - 18:00",
+    "languages": ["English", "Italian"],
+    "price": "$175",
+    "description": "Specializes in urinary health, minimally invasive treatments, and diagnostics.",
+    "image": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=900&q=80",
+    "biography": "Dr. Bell believes in evidence-based care and clear explanations at every step.",
+    "education": ["MD, Stanford University", "Urology Fellowship"],
+    "certificates": [
+      "American Urological Association",
+      "Stone Disease Specialist"
+    ],
+    "services": ["Urinalysis", "Stone Treatment", "Prostate Screening"],
+    "schedule": ["Mon 10:00", "Fri 12:30", "Sat 14:30"],
+    "reviews": [
+      {
+        "name": "Ben",
+        "comment": "Great experience and excellent follow-up.",
+        "rating": 4
+      }
+    ],
+    "availableTimes": ["10:00", "11:30", "12:30", "14:30", "16:00"]
+  },
+  {
+    "id": 12,
+    "slug": "dr-zoe-harper",
+    "name": "Dr. Zoe Harper",
+    "specialty": "Psychologist",
+    "department": "Emergency",
+    "experience": "8 years",
+    "rating": 4.9,
+    "workingDays": ["Mon", "Thu", "Sun"],
+    "workingHours": "11:00 - 19:00",
+    "languages": ["English", "Dutch"],
+    "price": "$130",
+    "description": "Provides compassionate psychological support and evidence-based therapies.",
+    "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=900&q=80",
+    "biography": "Dr. Harper helps patients build resilience through practical, empathetic counseling approaches.",
+    "education": [
+      "PhD, University of Amsterdam",
+      "Clinical Psychology Residency"
+    ],
+    "certificates": ["Licensed Clinical Psychologist", "Trauma-Informed Care"],
+    "services": ["Therapy", "Counseling", "Stress Support"],
+    "schedule": ["Mon 11:00", "Thu 15:00", "Sun 13:00"],
+    "reviews": [
+      {
+        "name": "Nina",
+        "comment": "Very insightful, calm, and practical.",
+        "rating": 5
+      }
+    ],
+    "availableTimes": ["11:00", "12:30", "15:00", "16:30", "18:00"]
+  }
+]
